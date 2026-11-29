@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Caches de ferramentas
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# SEGREDOS E DADOS - nunca vão para o git
+.env
+secrets/
+data/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
